@@ -1,3 +1,6 @@
+
+[How to handle sales tax on shipping: A state-by-state guide](https://www.avalara.com/blog/en/north-america/2022/02/how-to-handle-sales-tax-on-shipping-a-state-by-state-guide.html#:~:text=In%20general%2C%20delivery%2Drelated%20charges,the%20actual%20cost%20of%20delivery.)
+
 Digital Goods:
 
 - There are 28 states that tax digital products.
