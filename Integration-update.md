@@ -30,7 +30,7 @@ paypal
         },
         onApprove(data, actions) {},
     })
-    .render("#applepay-btn");
+    .render("#btn");
 ```
 
 #### No Shipping
@@ -61,7 +61,7 @@ paypal
             logResponse("onCancel", {})
         }
     })
-    .render("#applepay-btn");
+    .render("#btn");
 ```
 
 #### Shipping Contact prefill
@@ -95,7 +95,7 @@ paypal
         },
         onApprove(data, actions) {},
     })
-    .render("#applepay-btn");
+    .render("#btn");
 ```
 
 #### DigitalGoods (email)
@@ -117,6 +117,6 @@ paypal
         },
         onApprove(data, actions) {},
     })
-    .render("#applepay-btn");
+    .render("#btn");
 ```
 
