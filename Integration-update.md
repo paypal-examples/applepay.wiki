@@ -2,7 +2,7 @@
 
 Reference: `paymentRequest.applepay` 
 
-supported config options following applepay spec
+Current supported config options following applepay spec
 
 - [requiredShippingContactFields](https://developer.apple.com/documentation/apple_pay_on_the_web/applepaypaymentrequest/2216121-requiredshippingcontactfields)
 
