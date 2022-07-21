@@ -107,19 +107,7 @@ paypal
             applepay: {
                 requiredShippingContactFields: [
                    "email"
-                ],
-                shippingContact: {
-                    locality: "Cupertino",
-                    country: "United States",
-                    postalCode: "95014-2083",
-                    administrativeArea: "CA",
-                    emailAddress: "ravipatel@example.com",
-                    familyName: "Patel",
-                    addressLines: ["1 Infinite Loop"],
-                    givenName: "Ravi",
-                    countryCode: "US",
-                    phoneNumber: "(408) 555-5555",
-                },
+                ]
             },
         },
         createOrder(data, actions) {
