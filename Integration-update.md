@@ -21,7 +21,10 @@ paypal
         paymentRequest: {
             applepay: {
                 requiredShippingContactFields: [
-                    "postalAddress", "name", "phone", "email"
+                    "postalAddress", 
+                    "name", 
+                    "phone", 
+                    "email"
                 ]
             },
         },
