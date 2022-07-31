@@ -36,7 +36,7 @@ paypal
     .render("#btn");
 ```
 
-#### Shipping Options 
+#### Full Shipping Collection - Address/Options, Amount/Tax Update 
 ```
 const order = {
   purchase_units: [
@@ -100,7 +100,6 @@ async function calculateShipping(shippingAddress) {
 
   const { taxRate } = await res.json()
 
-  // based on zipcode change
   return {
     taxRate,
   }
@@ -130,13 +129,12 @@ paypal
       console.error(err)
     },
     async onApprove(data, actions) {
-      await fetch(`/capture/${data.orderID}`, {
+      const res = await fetch(`/capture/${data.orderID}`, {
         method: 'post',
-      }).then((res) => {
-        if (!res.ok) {
-          throw new Error('capture failed')
-        }
       })
+      if (!res.ok) {
+        throw new Error('capture failed')
+      }
     },
     async onShippingChange(data, actions) {
       const { amount, shipping } = order.purchase_units[0]
