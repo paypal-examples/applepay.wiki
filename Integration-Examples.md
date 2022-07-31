@@ -36,7 +36,12 @@ paypal
     .render("#btn");
 ```
 
-#### Full Shipping Collection - Address/Options, Amount/Tax Update 
+#### Full Shipping Collection 
+- Address
+- Options
+- Tax
+- Amount
+
 ```
 const order = {
   purchase_units: [
