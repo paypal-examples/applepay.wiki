@@ -46,9 +46,7 @@ paypal
         },
         paymentRequest: {
             applepay: {
-                requiredShippingContactFields: [
-
-                ],
+                requiredShippingContactFields: [],
             },
         },
         createOrder(data, actions) {
