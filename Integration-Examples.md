@@ -177,7 +177,7 @@ paypal
         selected: option.id === data.selected_shipping_option.id,
       }))
 
-      await fetch(`/orders/${data.orderID}`, {
+      const res = await fetch(`/orders/${data.orderID}`, {
         method: 'PATCH',
         headers: {
           'Content-Type': 'application/json',
@@ -189,7 +189,6 @@ paypal
             path: "/purchase_units/@reference_id=='default'/shipping/options",
             value: shippingOptions,
           },
-
           {
             op: 'replace',
             path: "/purchase_units/@reference_id=='default'/amount",
@@ -197,15 +196,11 @@ paypal
           },
         ]),
       })
-        .then((res) => {
-          if (!res.ok) {
-            throw new Error('patching order')
-          }
-          return actions.resolve()
-        })
-        .catch((err) => {
-          return actions.reject(err)
-        })
+
+      if (!res.ok) {
+        throw new Error('patching order')
+      }
+      return actions.resolve()
     },
   })
   .render('#applepay-btn')
