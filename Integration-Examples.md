@@ -37,7 +37,6 @@ paypal
 ```
 
 #### No Shipping
-Alternatively omit
 ```
 paypal
     .Buttons({
