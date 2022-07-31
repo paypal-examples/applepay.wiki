@@ -36,11 +36,10 @@ paypal
     .render("#btn");
 ```
 
-#### Full Shipping Collection 
-- Address
-- Options
-- Tax
-- Amount
+#### Full Shipping Collection - onShippingChange
+- Address Change
+- Shipping Option Change
+- Tax / Amount Update
 
 ```
 const order = {
