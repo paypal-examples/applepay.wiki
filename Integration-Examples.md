@@ -11,7 +11,7 @@ Config options
 
 #### Examples
 
-#### Shipping Contact Fields
+#### Collect Shipping Contact Fields
 ```
 paypal
     .Buttons({
