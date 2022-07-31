@@ -102,7 +102,7 @@ paypal
     .render("#btn");
 ```
 
-#### DigitalGoods (email)
+#### DigitalGoods
 ```
 paypal
     .Buttons({
