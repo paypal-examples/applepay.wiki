@@ -1,6 +1,6 @@
 
 
-Reference: `paymentRequest.applepay` 
+`paymentRequest.applepay` 
 
 Config options
 
