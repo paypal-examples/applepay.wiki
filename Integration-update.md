@@ -37,7 +37,7 @@ paypal
 ```
 
 #### No Shipping
-Alternatively omit `paymentRequest` prop
+Alternatively omit
 ```
 paypal
     .Buttons({
